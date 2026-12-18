@@ -9,8 +9,8 @@ A Streamlit app that ranks resumes against a job description and shows which req
 - Skill-gap detection (has / missing)
 
 ## Screenshots
-![Ranking](screenshots/ranking.png)
-![Skill match](screenshots/skills.png)
+![Ranking](Screenshots/ranking.png)
+![Skill match](Screenshots/skills.png)
 
 ## Tech Stack
 Python, Streamlit, scikit-learn, pandas, pdfplumber
